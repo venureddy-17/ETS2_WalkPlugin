@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projects/ETS2_WalkPlugin/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

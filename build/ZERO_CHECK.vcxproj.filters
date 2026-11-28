@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\ETS2_WalkPlugin\build\CMakeFiles\272e0b5f8f50d71052675e67649d133d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1AB4444A-5305-3228-8490-C727618E3574}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

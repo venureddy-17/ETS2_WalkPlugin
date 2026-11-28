@@ -1,0 +1,8 @@
+C:\Projects\ETS2_WalkPlugin\src\main.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\main.obj
+C:\Projects\ETS2_WalkPlugin\src\dx11_hook.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\dx11_hook.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\imgui.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\imgui_draw.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui_draw.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\imgui_tables.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui_tables.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\imgui_widgets.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui_widgets.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\backends\imgui_impl_win32.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui_impl_win32.obj
+C:\Projects\ETS2_WalkPlugin\external\imgui\backends\imgui_impl_dx11.cpp;C:\Projects\ETS2_WalkPlugin\build\ETS2_WalkPlugin.dir\Release\imgui_impl_dx11.obj

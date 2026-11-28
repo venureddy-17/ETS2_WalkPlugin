@@ -1,0 +1,4 @@
+C:/Projects/ETS2_WalkPlugin/build/CMakeFiles/minhook.dir
+C:/Projects/ETS2_WalkPlugin/build/CMakeFiles/ETS2_WalkPlugin.dir
+C:/Projects/ETS2_WalkPlugin/build/CMakeFiles/ALL_BUILD.dir
+C:/Projects/ETS2_WalkPlugin/build/CMakeFiles/ZERO_CHECK.dir
